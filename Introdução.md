@@ -4,7 +4,8 @@ Um _perceptron_ é composto pelas seguintes partes:
 * Entradas (X = {x<sub>1</sub>,x<sub>2</sub>,x<sub>3</sub>,...,x<sub>n</sub>})
 * Pesos (W = {w<sub>1</sub>,w<sub>2</sub>,w<sub>3</sub>,...,w<sub>n</sub>})
 * Limiar de ativação (Θ)
-* Soma com Pesos (∑) dada por (∑<sub>i=1</sub><sup>n</sup>x<sub>i</sub>*w<sub>i</sub>) - Θ 
-
+* Bias (x<sub>0</sub>) e o peso do bias (w<sub>0</sub>)
+* Soma com Pesos (u) dada por ( ∑<sub>i=0</sub><sup>n</sup> x<sub>i</sub> * w<sub>i</sub> ) - Θ 
+* Função de ativação g(u)
 
 [1] http://web.csulb.edu/~cwallis/artificialn/History.htm 
