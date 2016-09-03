@@ -11,7 +11,8 @@ Um _perceptron_ é composto pelas seguintes partes:
 O bias é um valor fixo, podendo ser alterado apenas o peso (w<sub>0</sub>) durante o aprendizado. O objetivo principal do bias é inserir a possibilidade de transladar o hiperplano que separa as categorias classificadas pelo _perceptron_.
 
 ![](http://www.mathworks.com/help/nnet/ug/percept_percla.gif)
-*Figura 1 *O hiperplano transladado pelo bias [2]
+
+**Figura 1 **O hiperplano transladado pelo bias [2]
 
 [1] http://web.csulb.edu/~cwallis/artificialn/History.htm 
 [2] http://www.mathworks.com/help/nnet/ug/perceptron-neural-networks.html
