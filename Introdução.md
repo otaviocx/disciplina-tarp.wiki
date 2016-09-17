@@ -26,6 +26,24 @@ O limiar de ativação (Θ) é utilizado para filtrar sinais de entrada de peque
 
 A função de ativação é a responsável por converter o potencial de ativação (domínio) no sinal de ativação (imagem). Seu principal objetivo é funcionar como uma regra que, caso satisfeita, o neurônio é ativado. Sem ela, o sinal de ativação não seria discreto e reduziria a capacidade de generalização do _perceptron_.
 
+O problema do OR é um dos problemas mais triviais de classificação. Trata-se da separação linear de duas classes binárias. Para resolução desse problema, um perceptron é suficiente. A Figura 3 apresenta um histórico de treinamento de um perceptron com duas entradas, taxa de aprendizagem em `0.5`, pesos iniciais em `[0.3192, 0.3129]` e bias em `-0.8649`. Como é possível observar, o perceptron converge (consegue classificar) com 3 épocas (tentativas). Cada gráfico apresenta uma época no treinamento. Assim, é possível observar que com o passar das épocas a linha que divide as classes vai se deslocando para a posição correta. Quando a linha está em uma posição que seja suficiente para separa as classes, o algoritmo para.
+
+![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaOR2.png)
+
+**Figura 3**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 0.5.
+
+A Figura 4 apresenta o resultado de aplicação do mesmo algoritmo do perceptron para classificação do OR, todavia, com taxa de aprendizagem `1.0`. É possível observar que agora o perceptron converge em apenas 2 épocas. Nota-se que o deslocamento da linha de separação das classes é mais rápido. Logo, quanto maior a taxa de aprendizagem, maior será o deslocamento da linha de separação. Se a taxa for muito alta, o deslocamento poderá ser maior do que o necessário impedindo que o perceptron convirja (chegue à uma solução para classificação).
+
+![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaOR2.png)
+
+**Figura 4**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 1.0.
+
+Quando os pesos iniciais são alterados, a classificação começa de maneira diferente. O algoritmo de aprendizagem garante que o perceptron chegue em uma separação correta das classes. A Figura 5 apresenta as épocas com pesos em `[0.6640, 0.1731]`. Nota-se que existe mais de uma solução para o problema.
+
+![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaORrand.png)
+
+**Figura 5**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 1.0 e pesos `[0.6640, 0.1731]`.
+
 [1] http://web.csulb.edu/~cwallis/artificialn/History.htm 
 
 [2] http://www.mathworks.com/help/nnet/ug/perceptron-neural-networks.html
