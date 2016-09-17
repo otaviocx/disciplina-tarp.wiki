@@ -14,15 +14,19 @@ Um _perceptron_ é composto pelas seguintes partes:
 
 A Figura 1 ilustra como as partes de um _perceptron_ o integram.
 
+<p align="center">
 ![](https://www.hiit.fi/u/ahonkela/dippa/img191.gif)
 
-<center>**Figura 1** Esquema de um _perceptron_ [3].</center>
+**Figura 1** Esquema de um _perceptron_ [3].
+</p>
 
 O bias é um valor fixo, podendo ser alterado apenas o peso (w<sub>0</sub>) durante o aprendizado. O objetivo principal do bias é inserir a possibilidade de transladar o hiperplano que separa as categorias classificadas pelo _perceptron_. A Figura 2 ilustra a utilização do bias.
 
+<p align="center">
 ![](http://www.mathworks.com/help/nnet/ug/percept_percla.gif)
 
-<center>**Figura 2**  O hiperplano transladado pelo bias [2].</center>
+**Figura 2**  O hiperplano transladado pelo bias [2].
+</p>
 
 O limiar de ativação (Θ) é utilizado para filtrar sinais de entrada de pequena ordem. Ao subtrair esse valor do somatório, o _perceptron_ garante que apenas valores acima do limiar poderão ativar o sinal de saída.
 
@@ -30,21 +34,27 @@ A função de ativação é a responsável por converter o potencial de ativaç�
 
 O problema do OR é um dos problemas mais triviais de classificação. Trata-se da separação linear de duas classes binárias. Para resolução desse problema, um perceptron é suficiente. A Figura 3 apresenta um histórico de treinamento de um perceptron com duas entradas, taxa de aprendizagem em `0.5`, pesos iniciais em `[0.3192, 0.3129]` e bias em `-0.8649`. Como é possível observar, o perceptron converge (consegue classificar) com 3 épocas (tentativas). Cada gráfico apresenta uma época no treinamento. Assim, é possível observar que com o passar das épocas a linha que divide as classes vai se deslocando para a posição correta. Quando a linha está em uma posição que seja suficiente para separa as classes, o algoritmo para.
 
+<p align="center">
 ![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaOR2.png)
 
-<center>**Figura 3**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 0.5.</center>
+**Figura 3**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 0.5.
+</p>
 
 A Figura 4 apresenta o resultado de aplicação do mesmo algoritmo do perceptron para classificação do OR, todavia, com taxa de aprendizagem `1.0`. É possível observar que agora o perceptron converge em apenas 2 épocas. Nota-se que o deslocamento da linha de separação das classes é mais rápido. Logo, quanto maior a taxa de aprendizagem, maior será o deslocamento da linha de separação. Se a taxa for muito alta, o deslocamento poderá ser maior do que o necessário impedindo que o perceptron convirja (chegue à uma solução para classificação).
 
+<p align="center">
 ![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaOR2.png)
 
-<center>**Figura 4**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 1.0.</center>
+**Figura 4**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 1.0.
+</p>
 
 Quando os pesos iniciais são alterados, a classificação começa de maneira diferente. O algoritmo de aprendizagem garante que o perceptron chegue em uma separação correta das classes. A Figura 5 apresenta as épocas com pesos em `[0.6640, 0.1731]`. Nota-se que existe mais de uma solução para o problema.
 
+<p align="center">
 ![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaORrand.PNG)
 
-<center>**Figura 5**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 1.0 e pesos `[0.6640, 0.1731]`.</center>
+**Figura 5**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 1.0 e pesos `[0.6640, 0.1731]`.
+</p>
 
 [1] http://web.csulb.edu/~cwallis/artificialn/History.htm 
 
