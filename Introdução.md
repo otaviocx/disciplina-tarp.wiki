@@ -1,3 +1,5 @@
+# Perceptron
+
 Para entender o conceito de Deep Learning antes é necessário entender o funcionamento das Redes Neurais Artificiais (RNA). Existem diversos tipos de RNA. Os fundamentos dessa tecnologia estão relacionados com o _perceptron_ [1]. Um _perceptron_, assim como um neurônio natural, possui várias entradas e uma única saída. No neurônio natural as entradas são chamadas de dendritos e a saída de axônio. No sistema nervoso central de um ser vivo, os axônios estão ligados aos dendritos de outros neurônios, formando a rede neural. No sistema nervoso periférico os dendritos estão ligados a sensores e os axônios a atuadores. Dessa forma os dendritos coletam dados do corpo e os axônios emitem sinais de controle ao corpo, de acordo com o resultado obtido pela rede neural.
 
 Um _perceptron_ é composto pelas seguintes partes:
