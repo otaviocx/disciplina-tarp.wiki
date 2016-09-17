@@ -40,7 +40,7 @@ A Figura 4 apresenta o resultado de aplicação do mesmo algoritmo do perceptron
 
 Quando os pesos iniciais são alterados, a classificação começa de maneira diferente. O algoritmo de aprendizagem garante que o perceptron chegue em uma separação correta das classes. A Figura 5 apresenta as épocas com pesos em `[0.6640, 0.1731]`. Nota-se que existe mais de uma solução para o problema.
 
-![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaORrand.png)
+![](https://github.com/otaviocx/disciplina-tarp/raw/master/capturaORrand.PNG)
 
 **Figura 5**  Treinamento de um perceptron para classificação do OR em duas entradas com taxa de aprendizagem 1.0 e pesos `[0.6640, 0.1731]`.
 
