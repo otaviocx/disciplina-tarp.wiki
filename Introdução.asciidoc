@@ -16,6 +16,7 @@ Um _perceptron_ é composto pelas seguintes partes:
 A Figura 1 ilustra como as partes de um _perceptron_ o integram.
 
 image::https://www.hiit.fi/u/ahonkela/dippa/img191.gif[]
+[.text-center]
 **Figura 1** - Esquema de um _perceptron_ [3].
 
 O bias é um valor fixo, podendo ser alterado apenas o peso (w<sub>0</sub>) durante o aprendizado. O objetivo principal do bias é inserir a possibilidade de transladar o hiperplano que separa as categorias classificadas pelo _perceptron_. A Figura 2 ilustra a utilização do bias.
