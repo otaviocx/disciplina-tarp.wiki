@@ -64,4 +64,4 @@ tem-se:
 `E(w) = 1/2 * ∑^L^~i=1~[d^k^-(∑^n^~i=0~ w~i~x~i~^k^ - Θ)]^2^`
 
 sabe-se que `ΔE = -∂E(w)/∂(w)`, logo `ΔE = -∂1/2 * ∑^L^~i=1~(d^k^-u^k^)^2^ / ∂w~i~^k^ = -(d^k^-u^k^)X~i~∂u^k^ / ∂w~i~^k^`
-assim `Δw~i~^k^ = -(d^k^-u^k^)x~i~` logo w~t+1~ = w~t~ + η(d^k^-u^k^)x~i~^k^`
+assim `Δw~i~^k^ = -(d^k^-u^k^)x~i~` logo `w~t+1~ = w~t~ + η(d^k^-u^k^)x~i~^k^`
