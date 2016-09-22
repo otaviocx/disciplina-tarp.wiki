@@ -48,3 +48,20 @@ image::https://github.com/otaviocx/disciplina-tarp/raw/master/capturaORrand.PNG[
 [2] http://www.mathworks.com/help/nnet/ug/perceptron-neural-networks.html
 
 [3] https://www.hiit.fi/u/ahonkela/dippa/node41.html
+
+== Adaline ==
+
+ADALINE é uma sigla para _Adaptative Linear Neuron_. Trata-se de uma rede neural também de apenas uma camada, baseada na _perceptron_. A diferença essencial da rede _Adaline_ para a _Perceptron_ é que o aprendizado é realizado através da correção dos erros com base no somatório ponderado das entradas (denotado por `u` na descrição acima e também como `net` em algumas referências) e não com base na saída da função de ativação. Na _Adaline_ é realizada uma regressão linear através do gradiente descendente em relação a W (vetor de  pesos). O gradiente é utilizado para calcular o erro quadrático médio que no caso da _Adaline_ é dados por: 
+
+`E(w) = 1/2 * ∑^L^~i=1~(d^k^-u^k^)^2^`
+
+como:
+
+`u = (∑^n^~i=0~ x~i~ * w~i~) - Θ`
+
+tem-se:
+
+`E(w) = 1/2 * ∑^L^~i=1~[d^k^-(∑^n^~i=0~ w~i~x~i~^k^ - Θ)]^2^`
+
+sabe-se que `ΔE = -∂E(w)/∂(w)`, logo `ΔE = -∂1/2 * ∑^L^~i=1~(d^k^-u^k^)^2^ / ∂w~i~^k^ = -(d^k^-u^k^)X~i~∂u^k^ / ∂w~i~^k^`
+assim `Δw~i~^k^ = -(d^k^-u^k^)x~i~` logo w~t+1~ = w~t~ + η(d^k^-u^k^)x~i~^k^`
