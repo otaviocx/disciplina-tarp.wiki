@@ -65,3 +65,27 @@ tem-se:
 
 sabe-se que `ΔE = -∂E(w)/∂(w)`, logo `ΔE = -∂1/2 * ∑^L^~i=1~(d^k^-u^k^)^2^ / ∂w~i~^k^ = -(d^k^-u^k^)X~i~∂u^k^ / ∂w~i~^k^`
 assim `Δw~i~^k^ = -(d^k^-u^k^)x~i~` logo `w~t+1~ = w~t~ + η(d^k^-u^k^)x~i~^k^`
+
+*Questão*: Independente dos valores inicias assumidos para o vetor de pesos do Adaline, uma mesma configuração final para w (final) será sempre obtida após a sua convergência?
+
+Não. De fato, por mais próximo que sejam os valores de w, eles serão diferentes. A função sigmoide pode ser considerada como uma versão contínua da função degrau, que é discreta. Para o Adaline é necessário usar funções de ativação como a sigmoide (continua). O erro quadrático é calculado a partir do gradiente. A função sigmoide aproxima rapidamente dos valores possíveis da função degrau. Todavia, nunca atingirá tais valores.
+
+A Figura 5 apresenta algumas épocas (iterações) para os mesmos valores iniciais de pesos e bias propostos anteriormente na rede _perceptron_: `w~1~ = 0.3192, w~2~ = 0.3129, b = -0.8649`. A rede converge com os valores apresentados na Tabela 1.  A Figura 6 apresenta o mesmo problema (OU) sendo classificado a partir de pesos e bias iniciais diferentes. Nesta imagem os valores iniciais são:  `w~1~ = -1.99743119, w~2~ = -0.38048251, b = 2.0`. A Tabela 2 apresenta os valores após convergência. 
+
+É possível observar que para a rede Adaline são necessárias muito mais épocas. Todavia, o resultado sempre converge em uma classificação ótima, diferente do perceptron, no qual, é suficiente que a classificação seja feita. Nota-se que a pesar de valores iniciais diferentes, a rede converge para uma mesma solução ótima. Assim, pode-se dizer que a rede Perceptron apresentará inúmeras possibilidades diferentes de classificação para o mesmo problema (não necessariamente boas). Em contra partida, a rede Adaline irá convergir sempre para a mesma solução ótima.
+
+image::https://github.com/otaviocx/disciplina-tarp/raw/master/adalineFixo.png[]
+*Figura 5* - Épocas para o treinamento da rede Adaline
+
+|===
+|Variavel|Valor|Descrição
+
+|*w~1~*||
+|===
+
+*Tabela 1* - Dados após convergência. Épocas conforme Figura 5.
+
+image::https://github.com/otaviocx/disciplina-tarp/raw/master/adalineRandom.png[]
+*Figura 6* - Épocas para o treinamento da rede Adaline. Pesos Iniciais diferentes dos da Figura 5.
+
+*Tabela 2* - Dados após convergência. Épocas conforme Figura 6.
